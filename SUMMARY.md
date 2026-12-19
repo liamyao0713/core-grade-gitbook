@@ -18,6 +18,10 @@
 
 ## Appendices
 
+```yaml
+hidden: true
+```
+
 * [Additional information](appendices/13-additional-information.md)
 * [A Glossary of GRADE terms](appendices/a-glossary-of-grade-terms.md)
 * [2. Framing the question](appendices/2.-framing-the-question.md)
@@ -41,3 +45,4 @@
 * [20. Writing footnotes to explain certainty of evidence judgments](appendices/20.-writing-footnotes-to-explain-certainty-of-evidence-judgments.md)
 * [21. Alternative format for summarizing the evidence- Evidence Profiles](appendices/21.-alternative-format-for-summarizing-the-evidence-evidence-profiles.md)
 * [22. Beyond Core GRADE. Risk of bias in individual studies: Randomised trials](appendices/22.-beyond-core-grade.-risk-of-bias-in-individual-studies-randomised-trials.md)
+* [23. Individual  MID vs. Group MID](appendices/23.-individual-mid-vs.-group-mid.md)
